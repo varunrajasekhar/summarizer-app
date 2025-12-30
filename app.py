@@ -59,7 +59,7 @@ class UploadForm(FlaskForm):
 
 vertexai.init(project=os.environ["PROJECT_ID"], location="us-central1")
 
-model = GenerativeModel("gemini-pro")
+model = GenerativeModel("gemini-1.5-flash-001")
 
 generation_config = GenerationConfig(
     temperature=0.3,
